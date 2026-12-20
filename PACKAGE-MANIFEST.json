@@ -1,0 +1,312 @@
+{
+  "created_utc": "2026-12-20T21:54:25.401600+00:00",
+  "files": [
+    {
+      "path": "ai-spyware-detection/README.md",
+      "bytes": 583,
+      "sha256": "405f63c46cfe0688de64d1d7bf7e8713eebe71a3134bc55a608c41a5ccdc66e4"
+    },
+    {
+      "path": "ai-spyware-detection/colab_training.ipynb",
+      "bytes": 21503,
+      "sha256": "652abe46752a6f5d71917cc259f152eac93576fd87d71e788883ccb531e16c4f"
+    },
+    {
+      "path": "ai-spyware-detection/colab_training_ember2024.ipynb",
+      "bytes": 17975,
+      "sha256": "034f866042e5934cf4ae1c8517121b5eaca97b48e0e00ebc6e711d7df8619e9f"
+    },
+    {
+      "path": "ai-spyware-detection/metrics/README.md",
+      "bytes": 607,
+      "sha256": "04e3b6470c801b9b6d5f42a76199a0f1acd8f3a7d609eb73b23ba8a41b074f26"
+    },
+    {
+      "path": "ai-spyware-detection/metrics/ember2024-win64-results.png",
+      "bytes": 115945,
+      "sha256": "66ba385045a166156d46390415de8a068ec893bd4eb06d4abb46504a59c10a98"
+    },
+    {
+      "path": "ai-spyware-detection/metrics/ember2024-win64-results.svg",
+      "bytes": 2600,
+      "sha256": "1773c85ada4531264f1b60b5ca31859505b5291236c52b8d0af24822cff9085c"
+    },
+    {
+      "path": "ai-spyware-detection/training-results/Win64-training.zip",
+      "bytes": 2521185,
+      "sha256": "49539097e3edf761508f0e37b58631b5c537547c1e7d3fdbd031c91ad8db731e"
+    },
+    {
+      "path": "ai-spyware-detection/training-results/evaluation.json",
+      "bytes": 3460,
+      "sha256": "649af8d7d21f090a3b24f8bafb8d83ca127337c8ef49cb1505594faaf63880f8"
+    },
+    {
+      "path": "ai-spyware-detection/verification/README.md",
+      "bytes": 1716,
+      "sha256": "8ee2e91031653680a29dcdf99cbce5d3ff41f71b1491b1c8b1fd7cb430187692"
+    },
+    {
+      "path": "ai-spyware-detection/verification/final-launch.json",
+      "bytes": 1925,
+      "sha256": "9c47ccf6dca32be2a7dcbe3df2727c05d63c361bec46184c407ad6cf621e38a9"
+    },
+    {
+      "path": "ai-spyware-detection/verification/integration-review.txt",
+      "bytes": 9322,
+      "sha256": "11fc92cd12a5473af48dd7ef25ab65dc8c067f217dab6fe52f39d52d4c7104f0"
+    },
+    {
+      "path": "ai-spyware-detection/verification/model-checks.json",
+      "bytes": 6536,
+      "sha256": "6aaf5ae35dffdba281169bf953d9a63acd036ceaa1cfdc915a35b61526a43ea2"
+    },
+    {
+      "path": "ai-spyware-detection/verification/verify_windows.py",
+      "bytes": 15151,
+      "sha256": "22184d208234f74f387faf33d634171fb92b2c4e7ffa2f094e359f487b4e2e12"
+    },
+    {
+      "path": "ai-spyware-detection/verification/windows-runtime.json",
+      "bytes": 9713,
+      "sha256": "17f5e5cd7255493bb96ae668cc324fe5d0ffabf9265c0778840a22b17f3327a9"
+    },
+    {
+      "path": "ai-spyware-detection/windows-process-monitor/README.md",
+      "bytes": 12683,
+      "sha256": "357fa2190ee0a50431d1234e79106b8ef2d1e2c9762895b5570dd8af21bd058d"
+    },
+    {
+      "path": "ai-spyware-detection/windows-process-monitor/binary_model.py",
+      "bytes": 3246,
+      "sha256": "2ee2a80d9c300cb9d3e40ffe767bb1a6770799c47f1520a454f126b4c68a26b0"
+    },
+    {
+      "path": "ai-spyware-detection/windows-process-monitor/calibrate-desktop.cmd",
+      "bytes": 322,
+      "sha256": "34835b73298613a6252e87dff1dee4f7f80cfaac3fa3f6ea9bf60ed4385b7936"
+    },
+    {
+      "path": "ai-spyware-detection/windows-process-monitor/calibrate_desktop.py",
+      "bytes": 8300,
+      "sha256": "ce88acbdddfe9ef9065f221ccdbcc336cb9bf6bdad764b6e91a5b370d0d13473"
+    },
+    {
+      "path": "ai-spyware-detection/windows-process-monitor/connect-gmail.cmd",
+      "bytes": 470,
+      "sha256": "1c6dfca702ce190bdce5c5bcb48fe177ecc9ff9c981115ec8402718de725d3d5"
+    },
+    {
+      "path": "ai-spyware-detection/windows-process-monitor/download_scan.py",
+      "bytes": 2464,
+      "sha256": "4bd1b1db4e6554d87670859bd4f5faf8e84b359e7a7ca3d837bc25129121d2b3"
+    },
+    {
+      "path": "ai-spyware-detection/windows-process-monitor/gmail_scan.py",
+      "bytes": 4916,
+      "sha256": "0ad8ef893bae1110d0fa5f68080f1df96d1e73ab1d64805a5b304b50c2c6b3be"
+    },
+    {
+      "path": "ai-spyware-detection/windows-process-monitor/import_colab.py",
+      "bytes": 4299,
+      "sha256": "a8b775f9208d73c3ffb0ef5c77a5c5600f03cc6ed4067b98e77756345ee251b9"
+    },
+    {
+      "path": "ai-spyware-detection/windows-process-monitor/live_model.py",
+      "bytes": 3701,
+      "sha256": "8c0addffff54b4fcc82185e13df4eee983d15fc3136be9d3902a76f46f9b582f"
+    },
+    {
+      "path": "ai-spyware-detection/windows-process-monitor/monitor.py",
+      "bytes": 27434,
+      "sha256": "7adbaa595c45f2c3eca9f76bb4ca4701c75ed2a79c5ba7701d3f1173397694b6"
+    },
+    {
+      "path": "ai-spyware-detection/windows-process-monitor/pdf_model.py",
+      "bytes": 5127,
+      "sha256": "f74fedd52e3b4b1dccf77f9d56b886f7150683b6733c15c4857938e4007f9b6b"
+    },
+    {
+      "path": "ai-spyware-detection/windows-process-monitor/record_session.py",
+      "bytes": 9403,
+      "sha256": "90c36cfadebe632e46f6bcdd4ea554ad7622b5466a9fae4b278b4bfc3c8aec49"
+    },
+    {
+      "path": "ai-spyware-detection/windows-process-monitor/requirements-ai.txt",
+      "bytes": 315,
+      "sha256": "97a5aa46152c430c71bd7ea6e7c7a851c4afcd28fb5ee0ada201d4b3900bd91f"
+    },
+    {
+      "path": "ai-spyware-detection/windows-process-monitor/requirements.txt",
+      "bytes": 56,
+      "sha256": "874c6eb2d3a92bec60fc8345dc943b11caf278bb97ab0d726c2d135ad022c20a"
+    },
+    {
+      "path": "ai-spyware-detection/windows-process-monitor/resolve-python.cmd",
+      "bytes": 750,
+      "sha256": "2c0ef3de7e88ed07954cd95e45d6bcd9d9fcef1ea1385aee1c85be5051d26d22"
+    },
+    {
+      "path": "ai-spyware-detection/windows-process-monitor/start-ai.cmd",
+      "bytes": 320,
+      "sha256": "cbeb4f289ce8ce46e548342e62bdba64aaa7e91ab9398836fcb75e899e8e3e75"
+    },
+    {
+      "path": "ai-spyware-detection/windows-process-monitor/start-calibrated.cmd",
+      "bytes": 176,
+      "sha256": "3b691b8390bba92c57ce8821d7aa54cdb003e2a6757b1ea7d8d8dc7615242c86"
+    },
+    {
+      "path": "ai-spyware-detection/windows-process-monitor/study-desktop.cmd",
+      "bytes": 58,
+      "sha256": "153d351e93e1fe924eb8b82225be2f8ffbdb0611e1688b7d319847205563dfa2"
+    },
+    {
+      "path": "ai-spyware-detection/windows-process-monitor/test_binary_model.py",
+      "bytes": 1214,
+      "sha256": "ae951d77e11148ec0a6b86e66773cd995a88f8c755769024edcbfa5d5ffa07a8"
+    },
+    {
+      "path": "ai-spyware-detection/windows-process-monitor/test_download_scan.py",
+      "bytes": 1734,
+      "sha256": "d972db92502565cb1f076b657cc3a2fa26d72ce89eb44411478dabca795288ac"
+    },
+    {
+      "path": "ai-spyware-detection/windows-process-monitor/test_import_colab.py",
+      "bytes": 3634,
+      "sha256": "6fd1cdaf531db84ea829193e06ebbce2248e6d8b69ad2914779401785dd81eb3"
+    },
+    {
+      "path": "ai-spyware-detection/windows-process-monitor/test_launchers.py",
+      "bytes": 1157,
+      "sha256": "70abd4c2d62efabe9422118be81b420843c2ae2dd016abb9dd533912ab9b0733"
+    },
+    {
+      "path": "ai-spyware-detection/windows-process-monitor/test_monitor_http.py",
+      "bytes": 1713,
+      "sha256": "49452e40578632f7cba9edfbfb94776324825b3cacd042a7e932271d9da595ea"
+    },
+    {
+      "path": "ai-spyware-detection/windows-process-monitor/test_pdf_model.py",
+      "bytes": 1700,
+      "sha256": "d03caa5db47c1691f2c06cd64aef697569f1bb06bcd26d7eb939517723daab2c"
+    },
+    {
+      "path": "ai-spyware-detection/windows-process-monitor/train_model.py",
+      "bytes": 11402,
+      "sha256": "2008b6f4a45a786ac501619d69c9c578e254cdd0c9116b7df17e6fde5ef68ed5"
+    },
+    {
+      "path": "ai-spyware-detection/windows-process-monitor/url_model.py",
+      "bytes": 4749,
+      "sha256": "ef6a12c6b185a69758faebcae5fbf589b72d2c2e9a69910a0dc2c1e3eeee514b"
+    },
+    {
+      "path": "ai-spyware-detection/windows-process-monitor/windows_processes.py",
+      "bytes": 4383,
+      "sha256": "ea72cf339671a4dd71d33626d796fb302a0da85b80b7e931a5b0d77d52adea2a"
+    },
+    {
+      "path": "ai-spyware-detection/windows-process-monitor/data/binary-model.json",
+      "bytes": 5930140,
+      "sha256": "5188608d3ea5415e6e8c577df8c6be152aca21e049584c1039e4e50f5e83c06d"
+    },
+    {
+      "path": "ai-spyware-detection/windows-process-monitor/data/pdf-model.joblib",
+      "bytes": 6737915,
+      "sha256": "cf76f395ad4a02367f992e8f8315d85af76755b2d2d72a8188c18d17839ad6b3"
+    },
+    {
+      "path": "ai-spyware-detection/windows-process-monitor/data/pdf-model.json",
+      "bytes": 23321,
+      "sha256": "163266e252b6064a9718d6e7b69476c183782862f1ff66b74423253a80a9c86a"
+    },
+    {
+      "path": "ai-spyware-detection/windows-process-monitor/data/url-model.json",
+      "bytes": 1473,
+      "sha256": "9a05ea5fa76e5367e88518b24f388a8192bba324219af211387c7844fd17b09f"
+    },
+    {
+      "path": "ai-spyware-detection/windows-process-monitor/data/calibration/20261118-193419-bb756b/evaluation.json",
+      "bytes": 4828,
+      "sha256": "ba44bffd175c8dfb425a6b81171fdc9fa916d423e879b978c25c469c06093c0c"
+    },
+    {
+      "path": "ai-spyware-detection/windows-process-monitor/data/calibration/20261118-193419-bb756b/model.joblib",
+      "bytes": 213999,
+      "sha256": "6939dde08ba56e3e474a8eb30976ac4b38fd6438917cdd47bbba8b70cd56a894"
+    },
+    {
+      "path": "ai-spyware-detection/windows-process-monitor/data/calibration/20261118-200506-27712e/evaluation.json",
+      "bytes": 5751,
+      "sha256": "2ea8b0b24b1266975bfd5428b3610d7c01d1ed6b4cea831a749b97e5b487d58f"
+    },
+    {
+      "path": "ai-spyware-detection/windows-process-monitor/data/calibration/20261118-200506-27712e/model.joblib",
+      "bytes": 326033,
+      "sha256": "29e594c153ef1a88a7c6976ec46070fea2a612c1b831d445d677e938a130d524"
+    },
+    {
+      "path": "ai-spyware-detection/windows-process-monitor/edge-extension/background.js",
+      "bytes": 1203,
+      "sha256": "b187badca43650fab4d720bd7cf6c3246a8530f7927f80510291961648d79db1"
+    },
+    {
+      "path": "ai-spyware-detection/windows-process-monitor/edge-extension/manifest.json",
+      "bytes": 468,
+      "sha256": "1f140bd9db0de2d83926e4d9f7d7ee2b0faf3558adc96f360a29c1400ffe0184"
+    },
+    {
+      "path": "ai-spyware-detection/windows-process-monitor/edge-extension/page-check.js",
+      "bytes": 2184,
+      "sha256": "4d76bf8757d69f97f5b9e6c91488b272290dbc6ba5cf91d20189886c756a78f8"
+    },
+    {
+      "path": "ai-spyware-detection/windows-process-monitor/pilot/evaluation.json",
+      "bytes": 3631,
+      "sha256": "7f011f1e0ea6df36ab5460346b7f08bfb7d413d42d5b077ad5c406f99c424481"
+    },
+    {
+      "path": "ai-spyware-detection/windows-process-monitor/pilot/model.joblib",
+      "bytes": 74481,
+      "sha256": "8baf10a265f090e55d43984babdbb4bbefd954d2a660d600966c3d5715483ad2"
+    },
+    {
+      "path": "ai-spyware-detection/windows-process-monitor/web/dashboard.js",
+      "bytes": 20208,
+      "sha256": "d030497fde0ecc0a8b3277d6b8200a3900d1136bdcc4625f8b091ab604b355bd"
+    },
+    {
+      "path": "ai-spyware-detection/windows-process-monitor/web/index.html",
+      "bytes": 4444,
+      "sha256": "25407e402c47c71f32aa94e3eb6dd49db9cf4f80ba631067ee18150b532d3adf"
+    },
+    {
+      "path": "ai-spyware-detection/windows-process-monitor/web/style.css",
+      "bytes": 3534,
+      "sha256": "c0ff64f392f9b23ea76aadbd270c174a3b5aafcf28d839f38b9c9848a3e3a684"
+    },
+    {
+      "path": "ai-spyware-detection/PACKAGE-README.txt",
+      "bytes": 2430,
+      "sha256": "28e8e4894e9f8bdc69d6b0f0ca2caaa29be92bfa20753d4fa728a20a6f5b180a"
+    },
+    {
+      "path": "ai-spyware-detection/environment-freeze.txt",
+      "bytes": 856,
+      "sha256": "42d59b1fe8598f1a7f34c0dda12adf3ec958340f820afb2d71f56158af3727e5"
+    }
+  ],
+  "reports_excluded": true,
+  "excluded_files": [
+    "ai-spyware-detection/REPORT.docx",
+    "ai-spyware-detection/REPORT.md",
+    "ai-spyware-detection/verification/report-format-verification.json",
+    "ai-spyware-detection/windows-process-monitor/REPORT-NOTES.txt",
+    "ai-spyware-detection/windows-process-monitor/dashboard-final-stderr.log",
+    "ai-spyware-detection/windows-process-monitor/dashboard-final-stdout.log",
+    "ai-spyware-detection/windows-process-monitor/dashboard-session.log",
+    "ai-spyware-detection/windows-process-monitor/data/calibration/20261118-200506-27712e/live.sqlite3",
+    "ai-spyware-detection/windows-process-monitor/data/calibration/20261118-200506-27712e/live.sqlite3-journal"
+  ]
+}

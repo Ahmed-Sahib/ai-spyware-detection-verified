@@ -1,0 +1,161 @@
+START-CALIBRATED ARGUMENT-FORWARDING REPRODUCTION
+Command: copied start-calibrated.cmd --help --port 18766 (with harmless start-ai.cmd argument echo stub)
+Exit: 0
+STDOUT:
+FORWARDED_ARGS=--port 8766 --model "C:\Users\msi-pc\OneDrive\Documents\ChatGPT\final pro\ai-spyware-detection\verification\launcher-check-z322tb6z\data\calibration\20261118-200506-27712e\model.joblib" --database "C:\Users\msi-pc\OneDrive\Documents\ChatGPT\final pro\ai-spyware-detection\verification\launcher-check-z322tb6z\data\calibration\20261118-200506-27712e\live.sqlite3"
+
+STDERR:
+
+POST-FIX START-CALIBRATED ARGUMENT-FORWARDING
+
+Command: copied start-calibrated.cmd --help --port 18766 (harmless start-ai.cmd argument echo stub)
+Exit: 0
+STDOUT:
+FORWARDED_ARGS=--port 8766 --model "C:\Users\msi-pc\OneDrive\Documents\ChatGPT\final pro\ai-spyware-detection\verification\launcher-check-4j0a11ep\data\calibration\20261118-200506-27712e\model.joblib" --database "C:\Users\msi-pc\OneDrive\Documents\ChatGPT\final pro\ai-spyware-detection\verification\launcher-check-4j0a11ep\data\calibration\20261118-200506-27712e\live.sqlite3" --help --port 18766
+
+STDERR:
+
+Command: cmd.exe /d /c "C:\Users\msi-pc\OneDrive\Documents\ChatGPT\final pro\ai-spyware-detection\windows-process-monitor\start-calibrated.cmd" --help
+Exit: 0
+STDOUT:
+usage: monitor.py [-h] [--port PORT] [--database DATABASE] [--model MODEL]
+                  [--ai-interval AI_INTERVAL] [--ai-samples AI_SAMPLES]
+                  [--downloads DOWNLOADS]
+
+Local Windows process telemetry server and collector.
+
+options:
+  -h, --help            show this help message and exit
+  --port PORT
+  --database DATABASE
+  --model MODEL         Locally generated model.joblib file.
+  --ai-interval AI_INTERVAL
+  --ai-samples AI_SAMPLES
+  --downloads DOWNLOADS
+                        Folder to watch for completed downloads.
+
+STDERR:
+
+Command: "C:\Users\msi-pc\OneDrive\Documents\ChatGPT\final pro\ai-spyware-detection\windows-process-monitor\.venv\Scripts\python.exe" -B -m unittest -v test_launchers
+Exit: 0
+STDOUT:
+
+STDERR:
+test_calibrated_launcher_forwards_user_arguments (test_launchers.LauncherTests.test_calibrated_launcher_forwards_user_arguments) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.138s
+
+OK
+
+FOCUSED PYTHON/LAUNCHER INTEGRATION CHECKS
+UTC: 2026-12-20T18:52:10.479797+00:00
+Python: 3.12.2 (tags/v3.12.2:6abddd9, Feb  6 2024, 21:26:36) [MSC v.1937 64 bit (AMD64)]
+OS: Windows-11-10.0.26300-SP0
+PASS URL feature/model shape: 13 finite features; model dimensions/scales/threshold valid
+PASS URL finite scores and IPv6 numeric feature (no network visits): {"https://example.test/": 0.16605796, "http://192.0.2.15/login-verify/account.php": 1.0, "https://[2001:db8::1]/signin": 0.99992933, "https://xn--example.test/wallet": 0.97195368}
+PASS URL query/fragment invariance: query/fragment do not enter model features
+PASS URL malformed input rejection: 5 invalid fixtures rejected
+PASS URL hostname-grouped data split: www/case/trailing-dot variants stay in one partition; labels map correctly; FTP skipped
+PASS Downloads watcher lifecycle using temporary text fixtures and fake scan callback: existing files skipped; new and modified files scanned after stable snapshots; partial suffix ignored then rename scanned; a double-positive result increments alerts once
+PASS Downloads watcher folder recovery: unavailable-folder error reported then cleared after directory returns
+RESILIENCE GAP (injected callback): DownloadScanner.run propagated OSError('simulated transient scan failure'); an uncaught callback exception would end its thread. This is a controlled failure injection, not an observed Defender failure.
+Command: cmd.exe /d /c "C:\Users\msi-pc\OneDrive\Documents\ChatGPT\final pro\ai-spyware-detection\windows-process-monitor\start-ai.cmd" --help
+Exit: 0
+STDOUT:
+usage: monitor.py [-h] [--port PORT] [--database DATABASE] [--model MODEL]
+                  [--ai-interval AI_INTERVAL] [--ai-samples AI_SAMPLES]
+                  [--downloads DOWNLOADS]
+
+Local Windows process telemetry server and collector.
+
+options:
+  -h, --help            show this help message and exit
+  --port PORT
+  --database DATABASE
+  --model MODEL         Locally generated model.joblib file.
+  --ai-interval AI_INTERVAL
+  --ai-samples AI_SAMPLES
+  --downloads DOWNLOADS
+                        Folder to watch for completed downloads.
+
+STDERR:
+
+PASS start-ai.cmd --help (no service/calibration started)
+Command: cmd.exe /d /c "C:\Users\msi-pc\OneDrive\Documents\ChatGPT\final pro\ai-spyware-detection\windows-process-monitor\calibrate-desktop.cmd" --help
+Exit: 0
+STDOUT:
+Starting Windows desktop calibration...
+usage: calibrate_desktop.py [-h] [--launch] [--report-only] [--resume RESUME]
+                            [--extended] [--preflight] [--output OUTPUT]
+
+Record, train, and evaluate a model on the local Windows desktop.
+
+options:
+  -h, --help       show this help message and exit
+  --launch
+  --report-only    Skip starting the live dashboard.
+  --resume RESUME  Resume an existing calibration run folder.
+  --extended       Run the longer 24-session desktop study.
+  --preflight      Only verify Windows TCP visibility.
+  --output OUTPUT  Parent folder for per-run recordings and results.
+
+STDERR:
+
+PASS calibrate-desktop.cmd --help (no service/calibration started)
+Command: cmd.exe /d /c "C:\Users\msi-pc\OneDrive\Documents\ChatGPT\final pro\ai-spyware-detection\windows-process-monitor\study-desktop.cmd" --help
+Exit: 0
+STDOUT:
+Starting Windows desktop calibration...
+usage: calibrate_desktop.py [-h] [--launch] [--report-only] [--resume RESUME]
+                            [--extended] [--preflight] [--output OUTPUT]
+
+Record, train, and evaluate a model on the local Windows desktop.
+
+options:
+  -h, --help       show this help message and exit
+  --launch
+  --report-only    Skip starting the live dashboard.
+  --resume RESUME  Resume an existing calibration run folder.
+  --extended       Run the longer 24-session desktop study.
+  --preflight      Only verify Windows TCP visibility.
+  --output OUTPUT  Parent folder for per-run recordings and results.
+
+STDERR:
+
+PASS study-desktop.cmd --help (no service/calibration started)
+Command: cmd.exe /d /c "C:\Users\msi-pc\OneDrive\Documents\ChatGPT\final pro\ai-spyware-detection\windows-process-monitor\connect-gmail.cmd"
+Exit: 1
+STDOUT:
+Pass the path to your Google desktop OAuth client JSON.
+
+STDERR:
+
+PASS connect-gmail.cmd missing-argument guard (no OAuth initiated)
+Optional configuration presence only (no secret contents read): Gmail token present=False; MONITOR_WEB_RISK_KEY configured=False
+NOT VERIFIED: authenticated Gmail mailbox polling/OAuth and real Google Web Risk responses; no credentials were supplied or inspected. Browser JavaScript is checked separately with API/DOM fixtures; these checks do not constitute installation in Edge.
+FAILURE COUNT: 0
+
+EDGE JAVASCRIPT FIXTURE CHECKS
+UTC: 2026-12-20T18:53:25.606Z
+Node: v24.24.0
+PASS JavaScript syntax edge-extension/background.js: node --check exit 0
+PASS JavaScript syntax edge-extension/page-check.js: node --check exit 0
+PASS JavaScript syntax web/dashboard.js: node --check exit 0
+PASS Extension manifest resolves scripts and loopback permission
+PASS Background strips userinfo/query/fragment and forwards signals
+PASS Background ignores non-HTTP and loopback pages
+PASS Background admits active main-frame commits and top-frame messages only
+PASS Background contains monitor-offline fetch rejection
+PASS Password form action overrides detected without reading password values
+PASS Same-host HTTPS form produces no phishing signal
+PASS Dynamic forms are debounced and signals deduplicated
+PASS Page-file payload uses UTF-8 byte cap and handles plain text
+FAILURE COUNT: 0
+Scope: JavaScript syntax and isolated API/DOM fixture execution only. No Edge installation, real browser visit, Gmail authorization, or Web Risk service request was performed.
+
+FINAL DOWNLOAD-RETRY CODE REVIEW
+The injected OSError gap recorded above was observed before the resilience fix.
+Current DownloadScanner.run catches OSError from the scan callback, records a concise retry status, leaves the failed file unhandled, and continues processing other files. A stable failed file is retried on the next poll. A later successful poll clears the error. Programming errors are not broadly swallowed.
+The new test_download_scan.py regression covers an injected transient error, another file completing in the same poll, successful retry, cleared error, and one alert per successfully handled file. The injected failure is not an observed Windows or Defender failure. Root ran the final regression suite; this final review did not repeat unchanged checks.
+README now documents the bundled Win64 import, separate detectors, 98.32% test accuracy versus 31.58% challenge recall, retry behavior, verification commands and evidence limitations. REPORT-NOTES.txt now identifies the old Win64 logistic numbers as historical and states the current LightGBM metrics. Authenticated Gmail and live Web Risk remain unverified without configured credentials. No report DOCX/Markdown formatting was edited by this agent.

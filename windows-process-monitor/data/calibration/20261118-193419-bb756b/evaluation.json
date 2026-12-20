@@ -1,0 +1,200 @@
+{
+  "features": [
+    "cpu_seconds_per_second",
+    "memory_change_mib",
+    "active_tcp_mean",
+    "active_tcp_peak",
+    "active_tcp_increase"
+  ],
+  "dataset": "desktop_calibration",
+  "validation_policy": "F1 with at most 5% false-positive windows overall and no alerts in benign-only sessions",
+  "constant_training_features": [],
+  "partitions": {
+    "train": {
+      "sessions": 5,
+      "windows": 10050,
+      "positives": 10,
+      "profiles": [
+        "benign-burst",
+        "ordinary",
+        "simulation-a",
+        "simulation-b"
+      ]
+    },
+    "validation": {
+      "sessions": 5,
+      "windows": 10373,
+      "positives": 10,
+      "profiles": [
+        "benign-burst",
+        "ordinary",
+        "simulation-a",
+        "simulation-b"
+      ]
+    },
+    "test": {
+      "sessions": 5,
+      "windows": 10369,
+      "positives": 10,
+      "profiles": [
+        "benign-burst",
+        "ordinary",
+        "simulation-c"
+      ]
+    }
+  },
+  "models": {
+    "fixed_tcp_concurrency_rule": {
+      "validation": {
+        "accuracy": 0.9933481152993349,
+        "precision": 0.10666666666666667,
+        "recall": 0.8,
+        "f1": 0.18823529411764706,
+        "roc_auc": 0.9974765994403165,
+        "false_positive_rate": 0.006465309273376435,
+        "confusion_matrix": [
+          [
+            10296,
+            67
+          ],
+          [
+            2,
+            8
+          ]
+        ],
+        "threshold": 8.0
+      },
+      "test": {
+        "accuracy": 0.9929597839714533,
+        "precision": 0.10126582278481013,
+        "recall": 0.8,
+        "f1": 0.1797752808988764,
+        "roc_auc": 0.997557679312675,
+        "false_positive_rate": 0.006853943430833092,
+        "confusion_matrix": [
+          [
+            10288,
+            71
+          ],
+          [
+            2,
+            8
+          ]
+        ],
+        "threshold": 8.0
+      },
+      "test_operations": {
+        "benign_only_seconds": 105.20099999997183,
+        "false_alert_episodes": 5,
+        "false_alert_episodes_per_hour": 171.10103516130854,
+        "scenarios": 2,
+        "detected_scenarios": 2,
+        "median_first_detection_seconds": 6.0314999999973224
+      }
+    },
+    "random_forest": {
+      "validation": {
+        "accuracy": 0.9997107876217102,
+        "precision": 1.0,
+        "recall": 0.7,
+        "f1": 0.8235294117647058,
+        "roc_auc": 0.9999710508539997,
+        "false_positive_rate": 0.0,
+        "confusion_matrix": [
+          [
+            10363,
+            0
+          ],
+          [
+            3,
+            7
+          ]
+        ],
+        "threshold": 0.8858810879679504
+      },
+      "test": {
+        "accuracy": 0.9990355868454046,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "roc_auc": 0.9996186890626508,
+        "false_positive_rate": 0.0,
+        "confusion_matrix": [
+          [
+            10359,
+            0
+          ],
+          [
+            10,
+            0
+          ]
+        ],
+        "threshold": 0.8858810879679504
+      },
+      "test_operations": {
+        "benign_only_seconds": 105.20099999997183,
+        "false_alert_episodes": 0,
+        "false_alert_episodes_per_hour": 0.0,
+        "scenarios": 2,
+        "detected_scenarios": 0,
+        "median_first_detection_seconds": null
+      },
+      "training_feature_importance": {
+        "cpu_seconds_per_second": 0.006678299236327639,
+        "memory_change_mib": 0.009875887645950463,
+        "active_tcp_mean": 0.4327355780556996,
+        "active_tcp_peak": 0.4875426956669817,
+        "active_tcp_increase": 0.0631675393950405
+      }
+    },
+    "isolation_forest": {
+      "validation": {
+        "accuracy": 0.9990359587390341,
+        "precision": 0.5,
+        "recall": 0.1,
+        "f1": 0.16666666666666666,
+        "roc_auc": 0.9955707806619705,
+        "false_positive_rate": 9.649715333397665e-05,
+        "confusion_matrix": [
+          [
+            10362,
+            1
+          ],
+          [
+            9,
+            1
+          ]
+        ],
+        "threshold": 0.8193900425807457
+      },
+      "test": {
+        "accuracy": 0.9988427042144855,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "roc_auc": 0.99778936190752,
+        "false_positive_rate": 0.0001930688290375519,
+        "confusion_matrix": [
+          [
+            10357,
+            2
+          ],
+          [
+            10,
+            0
+          ]
+        ],
+        "threshold": 0.8193900425807457
+      },
+      "test_operations": {
+        "benign_only_seconds": 105.20099999997183,
+        "false_alert_episodes": 0,
+        "false_alert_episodes_per_hour": 0.0,
+        "scenarios": 2,
+        "detected_scenarios": 0,
+        "median_first_detection_seconds": null
+      }
+    }
+  },
+  "selected_on_validation": "random_forest"
+}

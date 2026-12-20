@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="820" viewBox="0 0 1400 820">
+  <rect width="1400" height="820" fill="#ffffff"/>
+  <text x="80" y="78" font-family="Arial, sans-serif" font-size="38" font-weight="700" fill="#111827">EMBER2024 Win64 evaluation</text>
+  <text x="80" y="124" font-family="Arial, sans-serif" font-size="22" fill="#4b5563">Fixed threshold 0.6352 • test set and malware-only challenge set</text>
+
+  <text x="80" y="220" font-family="Arial, sans-serif" font-size="20" fill="#374151">Malware recall</text>
+  <rect x="340" y="180" width="800" height="58" rx="8" fill="#e5e7eb"/>
+  <rect x="340" y="180" width="781" height="58" rx="8" fill="#2563eb"/>
+  <text x="1160" y="220" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#111827">97.61%</text>
+  <text x="340" y="270" font-family="Arial, sans-serif" font-size="17" fill="#6b7280">Ordinary held-out test • 117,132 / 120,000 malicious files detected</text>
+
+  <text x="80" y="390" font-family="Arial, sans-serif" font-size="20" fill="#374151">Malware recall</text>
+  <rect x="340" y="350" width="800" height="58" rx="8" fill="#e5e7eb"/>
+  <rect x="340" y="350" width="253" height="58" rx="8" fill="#dc6b18"/>
+  <text x="1160" y="390" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#111827">31.58%</text>
+  <text x="340" y="440" font-family="Arial, sans-serif" font-size="17" fill="#6b7280">Evasive malware challenge • 1,994 / 6,315 detected</text>
+
+  <text x="80" y="560" font-family="Arial, sans-serif" font-size="20" fill="#374151">Test specificity</text>
+  <rect x="340" y="520" width="800" height="58" rx="8" fill="#e5e7eb"/>
+  <rect x="340" y="520" width="792" height="58" rx="8" fill="#059669"/>
+  <text x="1160" y="560" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#111827">99.02%</text>
+  <text x="340" y="610" font-family="Arial, sans-serif" font-size="17" fill="#6b7280">Ordinary held-out test • benign false-positive rate 0.98%</text>
+
+  <line x1="340" y1="680" x2="1140" y2="680" stroke="#9ca3af" stroke-width="2"/>
+  <g font-family="Arial, sans-serif" font-size="16" fill="#6b7280" text-anchor="middle">
+    <text x="340" y="715">0%</text><text x="500" y="715">20%</text><text x="660" y="715">40%</text>
+    <text x="820" y="715">60%</text><text x="980" y="715">80%</text><text x="1140" y="715">100%</text>
+  </g>
+  <text x="80" y="770" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#b45309">Challenge recall is much lower; test accuracy does not describe evasive-set performance.</text>
+</svg>

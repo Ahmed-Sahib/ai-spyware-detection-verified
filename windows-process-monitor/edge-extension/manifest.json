@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Windows Process Monitor Companion",
+  "version": "1.2.0",
+  "description": "Checks visited addresses and sends rendered HTML and text to the local Defender scanner.",
+  "permissions": ["webNavigation"],
+  "host_permissions": ["http://127.0.0.1/*"],
+  "background": {"service_worker": "background.js"},
+  "content_scripts": [
+    {"matches": ["http://*/*", "https://*/*"], "js": ["page-check.js"], "run_at": "document_idle"}
+  ]
+}

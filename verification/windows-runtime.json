@@ -1,0 +1,214 @@
+{
+  "started_utc": "2026-12-20T21:50:13.771006+00:00",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.12.2 (tags/v3.12.2:6abddd9, Feb  6 2024, 21:26:36) [MSC v.1937 64 bit (AMD64)]",
+  "python_executable": "C:\\Users\\msi-pc\\OneDrive\\Documents\\ChatGPT\\final pro\\ai-spyware-detection\\windows-process-monitor\\.venv\\Scripts\\python.exe",
+  "work_directory": "C:\\Users\\msi-pc\\OneDrive\\Documents\\ChatGPT\\final pro\\.verification-work\\windows-runtime-20261220-215013",
+  "checks": [
+    {
+      "name": "unit-and-regression-tests",
+      "status": "passed",
+      "at_utc": "2026-12-20T21:50:13.981617+00:00",
+      "details": {
+        "command": [
+          "C:\\Users\\msi-pc\\OneDrive\\Documents\\ChatGPT\\final pro\\ai-spyware-detection\\windows-process-monitor\\.venv\\Scripts\\python.exe",
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-v"
+        ],
+        "exit_code": 0,
+        "stdout": "",
+        "stderr": "test_format_and_ember_v3_scoring (test_binary_model.BinaryModelTests.test_format_and_ember_v3_scoring) ... ok\ntest_transient_scan_error_retries_and_other_files_continue (test_download_scan.DownloadScannerTests.test_transient_scan_error_retries_and_other_files_continue) ... ok\ntest_installs_ember_v3_export (test_import_colab.ColabImportTests.test_installs_ember_v3_export) ... ok\ntest_updates_only_exported_formats (test_import_colab.ColabImportTests.test_updates_only_exported_formats) ... ok\ntest_calibrated_launcher_forwards_user_arguments (test_launchers.LauncherTests.test_calibrated_launcher_forwards_user_arguments) ... ok\ntest_disconnected_headers_and_body_close_request_without_traceback (test_monitor_http.ResponseDisconnectTests.test_disconnected_headers_and_body_close_request_without_traceback) ... ok\ntest_unexpected_response_errors_are_not_suppressed (test_monitor_http.ResponseDisconnectTests.test_unexpected_response_errors_are_not_suppressed) ... ok\ntest_legacy_centroid_keeps_half_threshold (test_pdf_model.PdfModelTests.test_legacy_centroid_keeps_half_threshold) ... ok\ntest_logistic_uses_model_threshold (test_pdf_model.PdfModelTests.test_logistic_uses_model_threshold) ... ok\ntest_rejects_nonpositive_scale (test_pdf_model.PdfModelTests.test_rejects_nonpositive_scale) ... ok\n\n----------------------------------------------------------------------\nRan 10 tests in 0.242s\n\nOK\n"
+      }
+    },
+    {
+      "name": "installed-dependency-consistency",
+      "status": "passed",
+      "at_utc": "2026-12-20T21:50:14.790127+00:00",
+      "details": {
+        "command": [
+          "C:\\Users\\msi-pc\\OneDrive\\Documents\\ChatGPT\\final pro\\ai-spyware-detection\\windows-process-monitor\\.venv\\Scripts\\python.exe",
+          "-m",
+          "pip",
+          "check"
+        ],
+        "exit_code": 0,
+        "stdout": "No broken requirements found.",
+        "stderr": ""
+      }
+    },
+    {
+      "name": "fresh-monitor-startup",
+      "status": "passed",
+      "at_utc": "2026-12-20T21:50:16.073192+00:00",
+      "details": {
+        "http_status": 200,
+        "base_url": "http://127.0.0.1:60297",
+        "process_id": 10776
+      }
+    },
+    {
+      "name": "dashboard-static-assets",
+      "status": "passed",
+      "at_utc": "2026-12-20T21:50:18.263528+00:00",
+      "details": {
+        "paths": [
+          "/",
+          "/dashboard.js",
+          "/style.css"
+        ],
+        "http_status": 200
+      }
+    },
+    {
+      "name": "real-windows-process-telemetry",
+      "status": "passed",
+      "at_utc": "2026-12-20T21:50:18.279310+00:00",
+      "details": {
+        "status": "live",
+        "process_count": 327,
+        "persisted": true
+      }
+    },
+    {
+      "name": "real-process-isolation-forest-scoring",
+      "status": "passed",
+      "at_utc": "2026-12-20T21:50:18.729681+00:00",
+      "details": {
+        "model": "isolation_forest",
+        "scored_windows": 164,
+        "error": null
+      }
+    },
+    {
+      "name": "http-input-authorization",
+      "status": "passed",
+      "at_utc": "2026-12-20T21:50:21.611920+00:00",
+      "details": {
+        "telemetry_without_token": 401,
+        "attachment_without_origin": 403,
+        "edge_without_extension_headers": 403
+      }
+    },
+    {
+      "name": "url-model-and-extension-http-protocol",
+      "status": "passed",
+      "at_utc": "2026-12-20T21:50:21.658842+00:00",
+      "details": {
+        "http_status": 201,
+        "url": "https://example.com/review",
+        "logistic_score": 0.150427621427648,
+        "deduplicated_visits": 1,
+        "synthetic_page_signal_alerts": 1,
+        "web_risk": "disabled for isolated verification"
+      }
+    },
+    {
+      "name": "malformed-edge-requests-return-json-errors",
+      "status": "passed",
+      "at_utc": "2026-12-20T21:50:21.721634+00:00",
+      "details": {
+        "invalid_request_cases": 4,
+        "http_status": 400
+      }
+    },
+    {
+      "name": "pdf-attachment-http-and-actual-defender",
+      "status": "passed",
+      "at_utc": "2026-12-20T21:50:21.788971+00:00",
+      "details": {
+        "http_status": 200,
+        "fixture": "locally generated PDF",
+        "bytes": 609,
+        "model": {
+          "format": "PDF",
+          "score": 0.8772979445645703,
+          "threshold": 0.28762975351401915,
+          "flagged": true
+        },
+        "defender_verdict": "no_threats",
+        "note": "Confirms scan plumbing, not model accuracy or a malware detection benchmark."
+      }
+    },
+    {
+      "name": "win64-pe-attachment-http-and-actual-defender",
+      "status": "passed",
+      "at_utc": "2026-12-20T21:50:21.912096+00:00",
+      "details": {
+        "http_status": 200,
+        "fixture": "project Python executable",
+        "bytes": 270616,
+        "model": {
+          "format": "Win64",
+          "score": 0.002811493420606994,
+          "threshold": 0.6351915643692975,
+          "flagged": false
+        },
+        "defender_verdict": "no_threats",
+        "note": "Confirms scan plumbing, not model accuracy or a malware detection benchmark."
+      }
+    },
+    {
+      "name": "automatic-completed-download-scanning",
+      "status": "passed",
+      "at_utc": "2026-12-20T21:50:22.988972+00:00",
+      "details": {
+        "latest": {
+          "name": "verification.pdf",
+          "verdict": "no_threats",
+          "file_model": {
+            "format": "PDF",
+            "score": 0.8772979445645703,
+            "threshold": 0.28762975351401915,
+            "flagged": true
+          }
+        },
+        "alerts": 1,
+        "error": null
+      }
+    },
+    {
+      "name": "monitor-log-unhandled-exceptions",
+      "status": "passed",
+      "at_utc": "2026-12-20T21:50:28.521618+00:00",
+      "details": {
+        "unhandled_tracebacks": 0,
+        "scope": "this isolated verification run"
+      }
+    }
+  ],
+  "limitations": [
+    "Harmless fixture checks do not measure malware detection accuracy.",
+    "Supplied training/test/challenge benchmarks were not rerun.",
+    "Gmail OAuth and live Google Web Risk were not exercised.",
+    "Edge HTTP protocol checks do not establish that the extension is installed in a browser."
+  ],
+  "monitor_command": [
+    "C:\\Users\\msi-pc\\OneDrive\\Documents\\ChatGPT\\final pro\\ai-spyware-detection\\windows-process-monitor\\.venv\\Scripts\\python.exe",
+    "-u",
+    "-B",
+    "C:\\Users\\msi-pc\\OneDrive\\Documents\\ChatGPT\\final pro\\ai-spyware-detection\\windows-process-monitor\\monitor.py",
+    "--port",
+    "60297",
+    "--model",
+    "C:\\Users\\msi-pc\\OneDrive\\Documents\\ChatGPT\\final pro\\ai-spyware-detection\\windows-process-monitor\\data\\calibration\\20261118-200506-27712e\\model.joblib",
+    "--database",
+    "C:\\Users\\msi-pc\\OneDrive\\Documents\\ChatGPT\\final pro\\.verification-work\\windows-runtime-20261220-215013\\telemetry.sqlite3",
+    "--downloads",
+    "C:\\Users\\msi-pc\\OneDrive\\Documents\\ChatGPT\\final pro\\.verification-work\\windows-runtime-20261220-215013\\downloads",
+    "--ai-interval",
+    "1",
+    "--ai-samples",
+    "3"
+  ],
+  "monitor_process_id": 10776,
+  "verification_process_stopped": true,
+  "monitor_stdout": "Open the Windows process dashboard at http://127.0.0.1:60297\n",
+  "monitor_stderr": "127.0.0.1 - - [20/Dec/2026 23:50:18] \"GET / HTTP/1.1\" 200 -\n127.0.0.1 - - [20/Dec/2026 23:50:18] \"GET /dashboard.js HTTP/1.1\" 200 -\n127.0.0.1 - - [20/Dec/2026 23:50:18] \"GET /style.css HTTP/1.1\" 200 -\n127.0.0.1 - - [20/Dec/2026 23:50:21] \"POST /api/attachment-scan HTTP/1.1\" 403 -\n127.0.0.1 - - [20/Dec/2026 23:50:21] \"POST /api/edge-visits HTTP/1.1\" 403 -\n127.0.0.1 - - [20/Dec/2026 23:50:21] \"POST /api/edge-visits HTTP/1.1\" 201 -\n127.0.0.1 - - [20/Dec/2026 23:50:21] \"GET /api/edge-visits HTTP/1.1\" 200 -\n127.0.0.1 - - [20/Dec/2026 23:50:21] \"POST /api/edge-visits HTTP/1.1\" 201 -\n127.0.0.1 - - [20/Dec/2026 23:50:21] \"GET /api/edge-visits HTTP/1.1\" 200 -\n127.0.0.1 - - [20/Dec/2026 23:50:21] \"POST /api/edge-visits HTTP/1.1\" 400 -\n127.0.0.1 - - [20/Dec/2026 23:50:21] \"POST /api/edge-visits HTTP/1.1\" 400 -\n127.0.0.1 - - [20/Dec/2026 23:50:21] \"POST /api/edge-visits HTTP/1.1\" 400 -\n127.0.0.1 - - [20/Dec/2026 23:50:21] \"POST /api/edge-visits HTTP/1.1\" 400 -\n127.0.0.1 - - [20/Dec/2026 23:50:21] \"POST /api/attachment-scan HTTP/1.1\" 200 -\n127.0.0.1 - - [20/Dec/2026 23:50:22] \"POST /api/attachment-scan HTTP/1.1\" 200 -\n",
+  "finished_utc": "2026-12-20T21:50:28.521618+00:00",
+  "passed": 13,
+  "failed": 0,
+  "success": true
+}

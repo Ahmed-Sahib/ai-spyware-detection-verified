@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Windows Process Monitor</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/dashboard.js" defer></script>
+</head>
+<body>
+  <main>
+    <header class="page-header">
+      <div>
+        <h1>Windows Process Monitor</h1>
+        <p>Find unusual activity in running Windows processes.</p>
+      </div>
+      <span id="status" role="status">Connecting</span>
+    </header>
+    <p id="storage-warning" class="storage-warning" role="status" hidden>Storage is full. Live monitoring continues in memory.</p>
+
+    <div class="overview">
+      <section class="panel scan-panel" aria-labelledby="ai-heading">
+        <h2 id="ai-heading">Live AI scan</h2>
+        <p id="ai-status" role="status">Checking model availability.</p>
+        <dl class="metrics">
+          <div><dt>Processes observed</dt><dd id="count">—</dd></div>
+          <div>
+            <dt>Alerts</dt><dd id="live-alert-count">—</dd>
+            <dd id="alert-breakdown" class="alert-breakdown"></dd>
+          </div>
+        </dl>
+        <p class="check-in">Last agent check-in <strong id="last-seen">—</strong></p>
+        <div class="review-actions">
+          <button type="button" id="enable-notifications">Enable desktop notifications</button>
+          <p id="notification-status" role="status"></p>
+        </div>
+        <p id="download-result" role="status">Connecting to download scanner.</p>
+        <p id="download-folder" class="check-in"></p>
+        <p id="gmail-result" role="status"></p>
+        <p id="recent-alert-label" hidden>Alerts seen in the last 5 minutes</p>
+        <ul id="ai-alerts" class="alert-list"></ul>
+      </section>
+
+    </div>
+
+    <div class="details-stack">
+      <details class="panel">
+        <summary>Recent Edge pages</summary>
+        <p id="edge-status" role="status">Waiting for visits from the Edge extension.</p>
+        <ul id="edge-visits" class="alert-list"></ul>
+      </details>
+      <section class="panel" aria-labelledby="attachment-heading">
+        <h2 id="attachment-heading">Attachment scan</h2>
+        <dl class="metrics">
+          <div><dt>Alerts for selected attachment</dt><dd id="attachment-alert-count">—</dd></div>
+        </dl>
+        <div class="review-actions">
+          <button type="button" id="choose-attachment">Choose attachment</button>
+          <input type="file" id="attachment-file" hidden>
+        </div>
+        <p id="attachment-result" role="status"></p>
+        <p id="attachment-model-result" role="status"></p>
+      </section>
+      <details class="panel">
+        <summary>Model evaluation</summary>
+        <p id="ai-evaluation">Waiting for evaluation data.</p>
+      </details>
+      <details class="panel" id="response-panel">
+        <summary>Investigate a live alert</summary>
+        <p id="response-selection" role="status">Choose Review alert beside a live AI result.</p>
+        <div class="review-actions">
+          <button type="button" id="response-export" disabled>Save alert report</button>
+        </div>
+        <ol>
+          <li>Use the PID in Task Manager to identify the process. Check its name and creation time before acting on a saved alert.</li>
+          <li>In File Explorer, right-click the executable and choose <strong>Show more options → Scan with Microsoft Defender</strong>.</li>
+          <li>Review <strong>Windows Security → Virus &amp; threat protection → Protection history</strong> for Defender’s recommended action.</li>
+        </ol>
+        <p><a href="https://support.microsoft.com/en-us/windows/experience/scan-an-item-with-windows-security" target="_blank" rel="noopener noreferrer">Microsoft’s scan instructions</a></p>
+      </details>
+      <details class="panel">
+        <summary>Running processes</summary>
+        <div class="toolbar">
+          <label>Filter by name or PID <input id="filter" type="search" autocomplete="off"></label>
+        </div>
+        <p id="message" role="status">Waiting for the first observation.</p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th scope="col">Process</th><th scope="col">PID</th><th scope="col">CPU time</th><th scope="col">Working set</th></tr></thead>
+            <tbody id="processes"></tbody>
+          </table>
+        </div>
+      </details>
+    </div>
+  </main>
+</body>
+</html>

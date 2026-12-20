@@ -1,0 +1,112 @@
+{
+  "schema_version": 2,
+  "run": {
+    "dataset": "joyce8/EMBER2024",
+    "dataset_revision": "3d23efef7c0f0b702c5024400cfff4c3744a3832",
+    "feature_extractor": "FutureComputing4AI/EMBER2024@0ef753e81d98bf209f71b03cd331dfc190b5b54d",
+    "feature_spec": "thrember-pe-v3",
+    "format": "Win64",
+    "seed": 42,
+    "python": "3.13.18",
+    "numpy": "2.4.6",
+    "lightgbm": "4.6.0"
+  },
+  "formats": {
+    "Win64": {
+      "selected_on_validation": "lightgbm",
+      "validation": {
+        "lightgbm": {
+          "threshold": 0.6351915643692975
+        }
+      },
+      "test_selected": {
+        "threshold": 0.6351915643692975
+      },
+      "results": {
+        "format": "Win64",
+        "validation": {
+          "threshold": 0.6351915643692975,
+          "confusion_matrix": [
+            [
+              102721,
+              1035
+            ],
+            [
+              2098,
+              102146
+            ]
+          ],
+          "tn": 102721,
+          "fp": 1035,
+          "fn": 2098,
+          "tp": 102146,
+          "accuracy": 0.9849375,
+          "precision": 0.9899690834552873,
+          "recall": 0.9798741414373969,
+          "specificity": 0.9900246732719071,
+          "negative_predictive_value": 0.9799845447867276,
+          "f1": 0.9848957454501627,
+          "negative_f1": 0.9849790243317751,
+          "macro_f1": 0.9849373848909688,
+          "false_positive_rate": 0.009975326728092834,
+          "false_negative_rate": 0.020125858562603124,
+          "balanced_accuracy": 0.9849494073546521,
+          "matthews_correlation": 0.9699262210884493,
+          "roc_auc": 0.9987394411937288,
+          "average_precision_pr_auc": 0.9988286635210114,
+          "brier_score": 0.01137724865810254,
+          "log_loss": 0.04227139539016256
+        },
+        "test": {
+          "threshold": 0.6351915643692975,
+          "confusion_matrix": [
+            [
+              118828,
+              1172
+            ],
+            [
+              2868,
+              117132
+            ]
+          ],
+          "tn": 118828,
+          "fp": 1172,
+          "fn": 2868,
+          "tp": 117132,
+          "accuracy": 0.9831666666666666,
+          "precision": 0.9900933189072221,
+          "recall": 0.9761,
+          "specificity": 0.9902333333333333,
+          "negative_predictive_value": 0.976433079148041,
+          "f1": 0.9830468645091983,
+          "negative_f1": 0.9832847875016549,
+          "macro_f1": 0.9831658260054266,
+          "false_positive_rate": 0.009766666666666667,
+          "false_negative_rate": 0.0239,
+          "balanced_accuracy": 0.9831666666666666,
+          "matthews_correlation": 0.966429860873205,
+          "roc_auc": 0.9984256866666668,
+          "average_precision_pr_auc": 0.9985906894939887,
+          "brier_score": 0.012522489263048529,
+          "log_loss": 0.04666330514956944
+        },
+        "challenge": {
+          "threshold": 0.6351915643692975,
+          "malware_recall": 0.31575613618368964,
+          "malware_detected": 1994,
+          "samples": 6315,
+          "malware_samples": 6315,
+          "median_malware_score": 0.38176170170963153,
+          "note": "Challenge is malware-only; benign-dependent metrics are undefined."
+        },
+        "best_iteration": 799,
+        "feature_count": 2568,
+        "train_rows": 832000,
+        "validation_rows": 208000,
+        "test_rows": 240000,
+        "challenge_rows": 6315,
+        "fpr_cap": 0.01
+      }
+    }
+  }
+}

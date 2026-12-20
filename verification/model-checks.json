@@ -1,0 +1,43 @@
+{
+  "recorded_utc": "2026-12-20T18:50:21.425971+00:00",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.12.2 (tags/v3.12.2:6abddd9, Feb  6 2024, 21:26:36) [MSC v.1937 64 bit (AMD64)]",
+  "results": [
+    {
+      "command": [
+        "C:\\Users\\msi-pc\\OneDrive\\Documents\\ChatGPT\\final pro\\ai-spyware-detection\\windows-process-monitor\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-v"
+      ],
+      "cwd": "C:\\Users\\msi-pc\\OneDrive\\Documents\\ChatGPT\\final pro\\ai-spyware-detection\\windows-process-monitor",
+      "started_utc": "2026-12-20T18:49:26.426381+00:00",
+      "finished_utc": "2026-12-20T18:49:27.212102+00:00",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "test_format_and_ember_v3_scoring (test_binary_model.BinaryModelTests.test_format_and_ember_v3_scoring) ... ok\ntest_installs_ember_v3_export (test_import_colab.ColabImportTests.test_installs_ember_v3_export) ... ok\ntest_updates_only_exported_formats (test_import_colab.ColabImportTests.test_updates_only_exported_formats) ... ok\ntest_legacy_centroid_keeps_half_threshold (test_pdf_model.PdfModelTests.test_legacy_centroid_keeps_half_threshold) ... ok\ntest_logistic_uses_model_threshold (test_pdf_model.PdfModelTests.test_logistic_uses_model_threshold) ... ok\ntest_rejects_nonpositive_scale (test_pdf_model.PdfModelTests.test_rejects_nonpositive_scale) ... ok\n\n----------------------------------------------------------------------\nRan 6 tests in 0.208s\n\nOK\n",
+      "passed": true
+    },
+    {
+      "command": [
+        "C:\\Users\\msi-pc\\OneDrive\\Documents\\ChatGPT\\final pro\\ai-spyware-detection\\windows-process-monitor\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-c",
+        "\nimport json\nimport math\nimport sys\nimport tempfile\nfrom pathlib import Path\nimport numpy as np\nfrom binary_model import executable_format, load_model, score_binary\nfrom pdf_model import load_model as load_pdf, score_pdf\nfrom import_colab import install, read_export\n\nbinary = load_model()\nwin64 = binary['models']['Win64']\nassert win64['type'] == 'lightgbm_pe_v3'\nassert win64['booster'].num_feature() == 2568\nexe = Path(sys.executable)\nexe_result = score_binary(exe.read_bytes(), binary)\nassert exe_result['format'] == 'Win64'\nassert math.isfinite(exe_result['score']) and 0 <= exe_result['score'] <= 1\nassert exe_result['threshold'] == win64['threshold']\nassert exe_result['flagged'] == (exe_result['score'] >= exe_result['threshold'])\nassert score_binary(b'plain text', binary) is None\nassert executable_format(b'MZ' + b'\\0' * 10) is None\n\npdf = load_pdf()\nassert pdf['type'] == 'logistic_regression'\nbody = b'%PDF-1.4\\n1 0 obj\\n<< /Type /Catalog >>\\nendobj\\ntrailer\\n<< /Root 1 0 R >>\\n%%EOF\\n'\npdf_result = score_pdf(body, pdf)\nassert math.isfinite(pdf_result['score']) and 0 <= pdf_result['score'] <= 1\nassert pdf_result['threshold'] == pdf['threshold']\nassert pdf_result['flagged'] == (pdf_result['score'] >= pdf_result['threshold'])\nassert score_pdf(b'plain text', pdf) is None\n\nsource = Path('../training-results/Win64-training.zip')\nexport = read_export(source)\nassert set(export) == {'Win64'}\nwith tempfile.TemporaryDirectory(prefix='ai-spyware-import-check-') as directory:\n    folder = Path(directory)\n    binary_path = folder / 'binary.json'\n    pdf_path = folder / 'pdf.json'\n    original = json.loads(Path('data/binary-model.json').read_text(encoding='utf-8'))\n    binary_path.write_text(json.dumps(original), encoding='utf-8')\n    pdf_path.write_text('unchanged PDF sentinel', encoding='utf-8')\n    installed = install(source, pdf_path=pdf_path, binary_path=binary_path)\n    current = json.loads(binary_path.read_text(encoding='utf-8'))\n    for kind in set(original['models']) - {'Win64'}:\n        assert current['models'][kind] == original['models'][kind]\n    assert pdf_path.read_text(encoding='utf-8') == 'unchanged PDF sentinel'\n    assert current['models']['Win64'] == installed['Win64']\n    reloaded = load_model(binary_path)\n    assert reloaded['models']['Win64']['booster'].num_feature() == 2568\n    actual_report = json.loads(Path('../training-results/evaluation.json').read_text(encoding='utf-8'))['formats']['Win64']\n    assert current['models']['Win64']['report'] == actual_report\n\nprint(json.dumps({\n    'win64_model': win64['type'],\n    'win64_feature_count': win64['booster'].num_feature(),\n    'win64_test_executable': str(exe),\n    'win64_result': exe_result,\n    'pdf_model': pdf['type'],\n    'pdf_fixture': 'synthetic PDF-signature bytes; functional path only, not a labelled malware evaluation',\n    'pdf_result': pdf_result,\n    'unsupported_input': 'plain text and short MZ rejected',\n    'export_import': 'actual Win64-training.zip imported and reloaded in temporary paths; non-Win64 models and PDF unchanged; evaluation metadata matches',\n}, indent=2))\n"
+      ],
+      "cwd": "C:\\Users\\msi-pc\\OneDrive\\Documents\\ChatGPT\\final pro\\ai-spyware-detection\\windows-process-monitor",
+      "started_utc": "2026-12-20T18:50:16.965921+00:00",
+      "finished_utc": "2026-12-20T18:50:21.425971+00:00",
+      "exit_code": 0,
+      "stdout": "{\n  \"win64_model\": \"lightgbm_pe_v3\",\n  \"win64_feature_count\": 2568,\n  \"win64_test_executable\": \"C:\\\\Users\\\\msi-pc\\\\OneDrive\\\\Documents\\\\ChatGPT\\\\final pro\\\\ai-spyware-detection\\\\windows-process-monitor\\\\.venv\\\\Scripts\\\\python.exe\",\n  \"win64_result\": {\n    \"format\": \"Win64\",\n    \"score\": 0.002811493420606994,\n    \"threshold\": 0.6351915643692975,\n    \"flagged\": false\n  },\n  \"pdf_model\": \"logistic_regression\",\n  \"pdf_fixture\": \"synthetic PDF-signature bytes; functional path only, not a labelled malware evaluation\",\n  \"pdf_result\": {\n    \"score\": 0.9868592981372589,\n    \"threshold\": 0.28762975351401915,\n    \"flagged\": true\n  },\n  \"unsupported_input\": \"plain text and short MZ rejected\",\n  \"export_import\": \"actual Win64-training.zip imported and reloaded in temporary paths; non-Win64 models and PDF unchanged; evaluation metadata matches\"\n}\n",
+      "stderr": "",
+      "passed": true
+    }
+  ],
+  "limitations": [
+    "Functional checks use one existing trusted Win64 executable and synthetic PDF bytes; benchmark metrics were not recomputed from the full original dataset.",
+    "No Gmail, Defender, Edge, or browser UI check is claimed by this model-layer record."
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "VerifiedUtc": "2026-12-20T21:53:00.5270917Z",
+  "ActualLauncher": ".\\start-calibrated.cmd",
+  "HttpStatus": 200,
+  "Telemetry": "live",
+  "Processes": 328,
+  "ProcessDetector": "isolation_forest",
+  "Scored": 159,
+  "ModelError": null,
+  "MonitorProcessId": 27344,
+  "CommandLine": "\"C:\\Users\\msi-pc\\AppData\\Local\\Programs\\Python\\Python312\\python.exe\" -B \"C:\\Users\\msi-pc\\OneDrive\\Documents\\ChatGPT\\final pro\\ai-spyware-detection\\windows-process-monitor\\monitor.py\" --model \"C:\\Users\\msi-pc\\OneDrive\\Documents\\ChatGPT\\final pro\\ai-spyware-detection\\windows-process-monitor\\pilot\\model.joblib\" --ai-interval 1 --ai-samples 3 --port 8766 --model \"C:\\Users\\msi-pc\\OneDrive\\Documents\\ChatGPT\\final pro\\ai-spyware-detection\\windows-process-monitor\\data\\calibration\\20261118-200506-27712e\\model.joblib\" --database \"C:\\Users\\msi-pc\\OneDrive\\Documents\\ChatGPT\\final pro\\ai-spyware-detection\\windows-process-monitor\\data\\calibration\\20261118-200506-27712e\\live.sqlite3\"",
+  "Stdout": "Open the Windows process dashboard at http://127.0.0.1:8766\r\n",
+  "Stderr": "127.0.0.1 - - [20/Dec/2026 23:52:35] \"GET /api/edge-visits HTTP/1.1\" 200 -\r\n127.0.0.1 - - [20/Dec/2026 23:52:37] \"GET /api/edge-visits HTTP/1.1\" 200 -\r\n127.0.0.1 - - [20/Dec/2026 23:52:40] \"GET /api/edge-visits HTTP/1.1\" 200 -\r\n127.0.0.1 - - [20/Dec/2026 23:52:43] \"GET /api/edge-visits HTTP/1.1\" 200 -\r\n127.0.0.1 - - [20/Dec/2026 23:52:46] \"GET /api/edge-visits HTTP/1.1\" 200 -\r\n127.0.0.1 - - [20/Dec/2026 23:52:49] \"GET /api/edge-visits HTTP/1.1\" 200 -\r\n127.0.0.1 - - [20/Dec/2026 23:52:52] \"GET /api/edge-visits HTTP/1.1\" 200 -\r\n127.0.0.1 - - [20/Dec/2026 23:52:55] \"GET /api/edge-visits HTTP/1.1\" 200 -\r\n127.0.0.1 - - [20/Dec/2026 23:52:57] \"GET / HTTP/1.1\" 200 -\r\n127.0.0.1 - - [20/Dec/2026 23:52:59] \"GET /api/edge-visits HTTP/1.1\" 200 -\r\n"
+}

@@ -1,0 +1,178 @@
+{
+  "features": [
+    "cpu_seconds_per_second",
+    "memory_mib",
+    "memory_change_mib",
+    "active_tcp_mean",
+    "active_tcp_peak",
+    "active_tcp_increase"
+  ],
+  "constant_training_features": [
+    "active_tcp_mean",
+    "active_tcp_peak",
+    "active_tcp_increase"
+  ],
+  "partitions": {
+    "train": {
+      "sessions": 3,
+      "windows": 30,
+      "positives": 2,
+      "profiles": [
+        "benign-burst",
+        "ordinary",
+        "simulation-a"
+      ]
+    },
+    "validation": {
+      "sessions": 3,
+      "windows": 30,
+      "positives": 2,
+      "profiles": [
+        "benign-burst",
+        "ordinary",
+        "simulation-a"
+      ]
+    },
+    "test": {
+      "sessions": 3,
+      "windows": 30,
+      "positives": 2,
+      "profiles": [
+        "benign-burst",
+        "ordinary",
+        "simulation-b"
+      ]
+    }
+  },
+  "models": {
+    "fixed_tcp_concurrency_rule": {
+      "validation": {
+        "accuracy": 0.9333333333333333,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "roc_auc": 0.5,
+        "false_positive_rate": 0.0,
+        "confusion_matrix": [
+          [
+            28,
+            0
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "threshold": 8.0
+      },
+      "test": {
+        "accuracy": 0.9333333333333333,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "roc_auc": 0.5,
+        "false_positive_rate": 0.0,
+        "confusion_matrix": [
+          [
+            28,
+            0
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "threshold": 8.0
+      }
+    },
+    "random_forest": {
+      "validation": {
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "roc_auc": 1.0,
+        "false_positive_rate": 0.0,
+        "confusion_matrix": [
+          [
+            28,
+            0
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "threshold": 0.7486067093558696
+      },
+      "test": {
+        "accuracy": 0.9666666666666667,
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1": 0.6666666666666666,
+        "roc_auc": 0.9642857142857142,
+        "false_positive_rate": 0.0,
+        "confusion_matrix": [
+          [
+            28,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "threshold": 0.7486067093558696
+      },
+      "training_feature_importance": {
+        "cpu_seconds_per_second": 0.11355165366563152,
+        "memory_mib": 0.6151291431966798,
+        "memory_change_mib": 0.27131920313768887,
+        "active_tcp_mean": 0.0,
+        "active_tcp_peak": 0.0,
+        "active_tcp_increase": 0.0
+      }
+    },
+    "isolation_forest": {
+      "validation": {
+        "accuracy": 0.9333333333333333,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "roc_auc": 0.6785714285714286,
+        "false_positive_rate": 0.0,
+        "confusion_matrix": [
+          [
+            28,
+            0
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "threshold": 0.661841440598237
+      },
+      "test": {
+        "accuracy": 0.9333333333333333,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "roc_auc": 0.8392857142857143,
+        "false_positive_rate": 0.0,
+        "confusion_matrix": [
+          [
+            28,
+            0
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "threshold": 0.661841440598237
+      }
+    }
+  },
+  "selected_on_validation": "random_forest"
+}
